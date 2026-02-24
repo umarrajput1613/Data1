@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<style>
+body { 
+  background: grey;
+}
+h1 {
+  color: lime;
+  padding: 7px;
+  margin: 7px;
+  border-radius: 0px 5px 5px 0px;
+}
+button {
+ background: lime;
+ padding: 5px;
+ margin: 20px;
+ border: 0px;
+ border-radius: 0px 5px 5px 0px;
+ color: grey;
+}
+button:hover {
+  background: grey;
+ padding: 6px;
+ margin: 20px;
+ border: 1px solid black;
+ border-radius: 0px 5px 5px 0px;
+ color: lime;
+ font-weight: bold;
+}
+</style>
+<body>
+
+<h1 id="text" class="">Hello</h1>
+
+<button onclick="changeText()">Click Me</button>
+
+<script>
+function changeText() {
+  let el = document.getElementById("text");
+el.innerHTML = "Umar Learning JS 🔥";
+el.style.border = "1px solid black";
+}
+</script>
+
+</body>
+</html>
